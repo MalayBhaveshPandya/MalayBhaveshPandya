@@ -1,0 +1,33 @@
+name: Update Coding Dashboard
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # Daily at 00:00 UTC (05:30 IST)
+  workflow_dispatch:       # Manual run trigger
+
+permissions:
+  contents: write
+
+jobs:
+  update-dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate unified SVG dashboard
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_coding_dashboard.py
+
+      - name: Commit and push updated dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/coding-dashboard.svg assets/stats-cache.json
+          git diff --staged --quiet || (git commit -m "chore: update coding activity dashboard" && git push)
