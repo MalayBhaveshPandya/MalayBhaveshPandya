@@ -211,7 +211,7 @@
     "hard": 21,
     "totalEasy": 983,
     "totalMedium": 2168,
-    "totalHard": 1005,
+    "totalHard": 1006,
     "streak": 56,
     "activeDays": 115,
     "contestRating": 1460,
@@ -338,7 +338,7 @@
     "username": "MalayBhaveshPandya",
     "total": 140,
     "longestStreak": 6,
-    "currentStreak": 1,
+    "currentStreak": 0,
     "days": [
       {
         "date": "2025-12-28",
@@ -2172,6 +2172,11 @@
       },
       {
         "date": "2026-12-29",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-30",
         "count": 0,
         "level": 0
       }
