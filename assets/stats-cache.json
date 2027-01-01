@@ -205,15 +205,15 @@
   },
   "leetcode": {
     "username": "malaybhaveshpandya",
-    "totalSolved": 237,
-    "easy": 103,
+    "totalSolved": 238,
+    "easy": 104,
     "medium": 113,
     "hard": 21,
     "totalEasy": 983,
     "totalMedium": 2168,
     "totalHard": 1006,
     "streak": 56,
-    "activeDays": 115,
+    "activeDays": 116,
     "contestRating": 1460,
     "contestsAttended": 6,
     "dailyCounts": {
@@ -331,7 +331,8 @@
       "2026-11-20": 2,
       "2026-11-28": 2,
       "2026-11-29": 1,
-      "2026-12-11": 1
+      "2026-12-11": 1,
+      "2026-12-31": 1
     }
   },
   "github": {
@@ -2182,6 +2183,11 @@
       },
       {
         "date": "2026-12-31",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2027-01-01",
         "count": 0,
         "level": 0
       }
